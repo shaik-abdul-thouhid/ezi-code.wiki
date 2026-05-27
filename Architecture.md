@@ -80,7 +80,8 @@ This is the most important architectural choice in the project and the one that 
 
 ```
 src/
-  encoding/        UTF-8, UTF-16, UTF-32, transcoding
+  encoding/        UTF-8, UTF-16, UTF-32
+  transcoding/     transcoding all 9 variants between (UTF8/UTF16/UTF32), streaming
   unicode/
     properties/    general category, derived core, numeric, etc.
     casing/        simple, full, locale
