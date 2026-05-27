@@ -93,7 +93,7 @@ To actually do wrapping, you'd combine this iterator with display width and a ta
 
 Conformance: every line of LineBreakTest.txt is verified on every build.
 
-## [Performance](https://claude.ai/chat/Performance) characteristics
+## Performance characteristics
 
 Rough numbers on the benchmark corpus (see [Performance](Performance) for the full table):
 
@@ -115,4 +115,3 @@ All four iterators are zero-allocation and iterator-shaped. You can pause iterat
 
 - [[UAX #29: Unicode Text Segmentation](https://www.unicode.org/reports/tr29/)](https://www.unicode.org/reports/tr29/)
 - [[UAX #14: Unicode Line Breaking Algorithm](https://www.unicode.org/reports/tr14/)](https://www.unicode.org/reports/tr14/)
-- [[Testing](https://claude.ai/chat/Testing)](Testing): the conformance corpora used for verification
