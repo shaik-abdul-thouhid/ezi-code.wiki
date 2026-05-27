@@ -43,7 +43,7 @@ ezicode functions divide cleanly into two categories.
 
 **Allocator-taking**: batch normalization, full case folding of a string, anything that produces unbounded output. These take an explicit `std.mem.Allocator` and return `error{OutOfMemory}!T`.
 
-There's a third category: streaming normalization and segmentation iterators. These produce unbounded output over many calls but use a fixed internal buffer the caller provides or the type owns. They don't allocate. See [[Normalization](https://claude.ai/chat/Normalization)](Normalization) for the streaming Normalizer specifically.
+There's a third category: streaming normalization and segmentation iterators. These produce unbounded output over many calls but use a fixed internal buffer the caller provides or the type owns. They don't allocate. See (Normalization) for the streaming Normalizer specifically.
 
 The rule for callers: if a function takes an allocator, it can allocate. If it doesn't, it can't. No hidden mallocs, no surprise GCs, no thread-local pools. This makes ezicode usable in places where ICU and most other Unicode libraries aren't, including embedded contexts.
 
@@ -74,7 +74,7 @@ Some deliberate omissions, with reasons:
 
 Every algorithm with an official UCD conformance test file has every row of that file checked on every test build. NormalizationTest.txt, GraphemeBreakTest.txt, WordBreakTest.txt, SentenceBreakTest.txt, LineBreakTest.txt. Plus every-codepoint walks for properties, derived properties, script assignments, and quick-check results. Plus hostile inputs the standard doesn't include (Zalgo combining-mark stress, malformed UTF-8, Stream-Safe boundary cases).
 
-This is the most important architectural choice in the project and the one that takes the longest to do well. See [[Testing](https://claude.ai/chat/Testing)](Testing) for the full picture.
+This is the most important architectural choice in the project and the one that takes the longest to do well.
 
 ## Module layout
 
