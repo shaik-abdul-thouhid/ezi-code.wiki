@@ -62,7 +62,7 @@ const final = normalizer.finalize();
 <p>The Unicode standard defines a set of characters that decompose canonically but are not allowed to be recomposed during NFC (the Composition Exclusion list, derived from <code>DerivedNormalizationProps.txt</code>). ezicode honors this list. If you pass a character in the exclusion list through NFC, its decomposition is reordered canonically but not recomposed back into the original.</p>
 <p>This matches the spec and is what NormalizationTest.txt expects.</p>
 <h2>Performance characteristics</h2>
-<p>Rough numbers on the benchmark corpus (see <a href="https://claude.ai/chat/Performance">Performance</a> for the full table):</p>
+<p>Rough numbers on the benchmark corpus:</p>
 <ul>
 <li>Quick-check fast path on already-NFC text: bounded by memcpy speed.</li>
 <li>Batch NFC on text that needs work: ~225 MiB/s on hot caches. The bottleneck is the canonical reorder for combining-mark runs.</li>
@@ -79,7 +79,6 @@ const final = normalizer.finalize();
 <h2>See also</h2>
 <ul>
 <li><a href="https://www.unicode.org/reports/tr15/">UAX #15: Unicode Normalization Forms</a></li>
-<li><a href="https://claude.ai/chat/Testing#normalization">NormalizationTest.txt conformance</a></li>
 <li><a href="https://www.unicode.org/reports/tr15/#Stream_Safe_Text_Format">Stream-Safe Text Format</a></li>
 </ul></body></html># Normalization
 
@@ -172,7 +171,7 @@ The Unicode standard defines a set of characters that decompose canonically but 
 
 This matches the spec and is what NormalizationTest.txt expects.
 
-## [Performance](https://claude.ai/chat/Performance) characteristics
+## Performance characteristics
 
 Rough numbers on the benchmark corpus (see [Performance](Performance) for the full table):
 
@@ -192,5 +191,4 @@ A few failure modes worth knowing about:
 ## See also
 
 - [[UAX #15: Unicode Normalization Forms](https://www.unicode.org/reports/tr15/)](https://www.unicode.org/reports/tr15/)
-- [[NormalizationTest.txt conformance](https://claude.ai/chat/Testing#normalization)](Testing#normalization)
 - [[Stream-Safe Text Format](https://www.unicode.org/reports/tr15/#Stream_Safe_Text_Format)](https://www.unicode.org/reports/tr15/#Stream_Safe_Text_Format)
