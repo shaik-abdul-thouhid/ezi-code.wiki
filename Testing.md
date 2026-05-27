@@ -50,11 +50,10 @@ ScriptExtensions.txt | UAX #24 script extensions | every codepoint
 <p><strong>Malformed UTF-8</strong> — inputs with overlong sequences, lone continuation bytes, truncated sequences, surrogates encoded as UTF-8. The decoder is expected to either reject (strict mode) or substitute U+FFFD (lossy mode) per WHATWG spec.</p>
 <p><strong>Empty and minimum-sized inputs</strong> — empty strings, single-codepoint strings, single-byte strings, single-grapheme strings, and so on.</p>
 <p><strong>Boundary codepoints</strong> — <code>U+0000</code>, <code>U+007F</code>, <code>U+0080</code>, <code>U+07FF</code>, <code>U+0800</code>, <code>U+FFFF</code>, <code>U+10000</code>, <code>U+10FFFF</code>. These tend to surface off-by-one bugs in encoding boundaries.</p>
-<h2>How to run</h2>
-<pre><code class="language-bash"># fast: spot tests for quick edit loops
-zig build test-fast
 
-# full conformance: every UCD corpus, every-codepoint walks, adversarial inputs
+<h2>How to run</h2>
+
+<pre><code class="language-bash"># full conformance: every UCD corpus, every-codepoint walks, adversarial inputs
 zig build test
 
 # release-mode tests with safety checks on
