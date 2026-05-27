@@ -73,7 +73,7 @@ Currently tracks Zig `0.17.0-dev`. Will pin to `0.17.0` when that lands.
 
 ## Why another one?
 
-There are already two Zig Unicode libraries worth knowing about: [[zg](https://codeberg.org/atman/zg)](https://codeberg.org/atman/zg) and [[uucode](https://github.com/ringtailsoftware/uucode)](https://github.com/ringtailsoftware/uucode). Both are well-built and have shipped real software. UCD space though is moving target, the surface is pretty small and both `uucode` and `zg` cover them pretty well. But `ezi-code` aims to be a zig-native complete text-processing library.
+There are already two Zig Unicode libraries worth knowing about: [zg](https://codeberg.org/atman/zg) and [uucode](https://github.com/ringtailsoftware/uucode). Both are well-built and have shipped real software. UCD space though is moving target, the surface is pretty small and both `uucode` and `zg` cover them pretty well. But `ezi-code` aims to be a zig-native complete text-processing library.
 
 > ezicode picks *compile-time-const* tables instead. Everything lives in `.rodata`, no initialization runs, no allocator is needed for property questions, and the data is thread-safe by construction. The tradeoff is a larger binary and longer compile times for the codegen step that produces the tables.
 
