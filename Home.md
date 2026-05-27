@@ -40,16 +40,16 @@ It does not handle locale formatting. Dates, numbers, currencies, plurals, calen
 
 ```zig
 // build.zig
-const ezicode = b.dependency("ezicode", .{
+const ezicode = b.dependency("ezi_code", .{
     .target = target,
     .optimize = optimize,
 });
-exe.root_module.addImport("ezicode", ezicode.module("ezicode"));
+exe.root_module.addImport("ezi_code", ezicode.module("ezi_code"));
 ```
 
 ```zig
 // in your code
-const unicode = @import("ezicode").unicode;
+const unicode = @import("ezi_code").unicode;
 const casing = unicode.casing;
 const segmentation = unicode.segmentation;
 
