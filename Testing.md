@@ -90,4 +90,3 @@ test success
 }
 </code></pre>
 <p>Inline tests live next to the code they test, in the same <code>.zig</code> file. Conformance tests against external corpora live in dedicated test files under <code>src/</code> and <code>tests/</code>. The convention is: spot tests inline; corpus-driven tests in dedicated files.</p>
-<p>When you find a real bug, write the test for it before the fix, then make the test pass with the fix. This was the workflow for the <code>MAX_FEED_OUTPUT</code> overflow that was found via adversarial Zalgo input: the test came first, exposed the bug, the fix landed, the test now guards against regression.</p></body></html>
