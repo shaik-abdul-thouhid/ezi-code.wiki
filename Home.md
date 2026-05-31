@@ -19,7 +19,6 @@ It does not handle locale formatting. Dates, numbers, currencies, plurals, calen
 
 ## What's not included
 
-- Bidirectional layout (UAX #9). On the roadmap.
 - Collation (UTS #10). On the roadmap. Root DUCET only; tailoring is CLDR.
 - Anything in CLDR. Wrap ICU above ezicode for that, will provide a clean interface to plug-in icu4x library with ezicode.
 
