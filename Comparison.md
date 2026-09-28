@@ -36,7 +36,7 @@ Transliteration | ❌ | ❌ | ❌ | ✅ | ✅
 Zero-setup (no init step) | ✅ | ❌ | ❌ | partial | ❌
 Zero-allocation queries | ✅ | partial | partial | partial | ❌
 Conformance test suite published | ✅ | partial | partial | ✅ | ✅
-Unicode version | 17 | 16 | 16 | 17 | 16
+Unicode version | 18 | 16 | 16 | 17 | 16
 
 
 <p>The columns above the bidi/collation rows are the UCD layer. Everything below is CLDR or specialized. ezicode does the UCD layer well and stops there; ICU does both and is correspondingly larger.</p>
@@ -87,7 +87,7 @@ Unicode version | 17 | 16 | 16 | 17 | 16
 <p>Three areas where ezicode has a real lead today:</p>
 <p><strong>Allocation discipline.</strong> ezicode is the only library on the list with truly zero-allocation streaming normalization. For property lookups, ezicode is allocator-free across the board where the alternatives sometimes take an allocator parameter. For embedded or memory-constrained Zig projects, this is the biggest single differentiator.</p>
 <p><strong>Algorithmic coverage in Zig.</strong> ezicode has sentence segmentation and line breaking; zg and uucode do not. If you need either of those algorithms in Zig and don't want to bind to ICU, ezicode is currently the only option.</p>
-<p><strong>Unicode version.</strong> ezicode is on Unicode 17. zg and uucode are on Unicode 16 as of this writing. ICU4C is typically a release behind. For projects that need the latest character coverage, this matters.</p>
+<p><strong>Unicode version.</strong> ezicode is on Unicode 18. zg and uucode are on Unicode 16 as of this writing. ICU4C is typically a release behind. For projects that need the latest character coverage, this matters.</p>
 <p><strong>Conformance rigor.</strong> Every algorithm with an official conformance test file has every row of that file verified on every build. Adversarial inputs (Zalgo, malformed UTF-8, Stream-Safe violations) are included beyond the standard's own tests. The test suite is published and runnable. zg and uucode test thoroughly but don't run the full external corpora on every build in the same way.</p>
 <h2>TL;DR</h2>
 <p>If you're in Zig and you need Unicode at the character layer, ezicode is the most complete current option. If you also need locale formatting or you need a 1.0-stable library <em>today</em>, look at ICU or zg respectively. If you're in another language, ICU is what you want.</p></body></html># Comparison
@@ -132,7 +132,7 @@ The libraries worth comparing against:
 | Zero-setup (no init step) | ✅ | ❌ | ❌ | partial | ❌ |
 | Zero-allocation queries | ✅ | partial | partial | partial | ❌ |
 | Conformance test suite published | ✅ | partial | partial | ✅ | ✅ |
-| Unicode version | 17 | 16 | 16 | 17 | 16 |
+| Unicode version | 18 | 16 | 16 | 17 | 16 |
 
 The columns above the bidi/collation rows are the UCD layer. Everything below is CLDR or specialized. ezicode does the UCD layer well and stops there; ICU does both and is correspondingly larger.
 
@@ -190,7 +190,7 @@ Three areas where ezicode has a real lead today:
 
 **Algorithmic coverage in Zig.** ezicode has sentence segmentation and line breaking; zg and uucode do not. If you need either of those algorithms in Zig and don't want to bind to ICU, ezicode is currently the only option.
 
-**Unicode version.** ezicode is on Unicode 17. zg and uucode are on Unicode 16 as of this writing. ICU4C is typically a release behind. For projects that need the latest character coverage, this matters.
+**Unicode version.** ezicode is on Unicode 18. zg and uucode are on Unicode 16 as of this writing. ICU4C is typically a release behind. For projects that need the latest character coverage, this matters.
 
 **Conformance rigor.** Every algorithm with an official conformance test file has every row of that file verified on every build. Adversarial inputs (Zalgo, malformed UTF-8, Stream-Safe violations) are included beyond the standard's own tests. The test suite is published and runnable. zg and uucode test thoroughly but don't run the full external corpora on every build in the same way.
 
