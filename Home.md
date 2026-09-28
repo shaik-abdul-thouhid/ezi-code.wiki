@@ -1,7 +1,7 @@
 
 # ezicode
 
-A Unicode engine for Zig. Unicode 17.
+A Unicode engine for Zig. Unicode 18.
 
 ezicode handles the character side of text: encoding, codepoint properties, normalization, segmentation, casing, scripts, and display width. The tables are baked at compile time into the binary; nothing initializes at startup and nothing allocates to answer property questions.
 
