@@ -5,7 +5,7 @@
 <ul>
 <li><strong>486 test blocks</strong> as of writing</li>
 <li><strong>~9,200 lines of test code</strong> across inline tests in source files and dedicated test files</li>
-<li><strong>~26 seconds</strong> to run the full suite in <code>ReleaseSafe</code> mode</li>
+<li><strong>~26 seconds</strong> to run the full suite in <code>safe</code> mode</li>
 <li><strong>Six UCD conformance corpora</strong> validated row-by-row on every build</li>
 <li><strong>Every-codepoint walks</strong> for properties, scripts, normalization quick-check, and others</li>
 </ul>
@@ -57,12 +57,12 @@ ScriptExtensions.txt | UAX #24 script extensions | every codepoint
 zig build test
 
 # release-mode tests with safety checks on
-zig build test -Doptimize=ReleaseSafe
+zig build test -Doptimize=safe
 
 # verbose summary
 zig build test --summary all
 </code></pre>
-<p>A typical run in <code>ReleaseSafe</code> looks like:</p>
+<p>A typical run in <code>safe</code> looks like:</p>
 <pre><code>Build Summary: 11/11 steps succeeded; 486/486 tests passed
 test success
 ├─ run test 1 pass (1 total) 6ms
